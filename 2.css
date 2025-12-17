@@ -1,0 +1,16 @@
+let open = false;
+
+function openSettings() {
+  document.getElementById("settings").style.right = open ? "-200px" : "10px";
+  open = !open;
+}
+
+function toggleMode() {
+  if (document.body.style.background === "white") {
+    document.body.style.background = "#111";
+    document.body.style.color = "white";
+  } else {
+    document.body.style.background = "white";
+    document.body.style.color = "black";
+  }
+}
